@@ -1,3 +1,8 @@
+---
+description: File-level dependency map for the package created from this template: the recording format (imports, used-by, exports per file) and a placeholder map to fill in after the first code exploration. Read it to find what depends on a file, and update it when exploration shows it is missing or stale.
+read_when: locating which files import or call a module, or after exploring the code
+---
+
 # File Map
 
 ファイルレベルの依存関係を記録するドキュメント。初回コード探索後に追記していく。
