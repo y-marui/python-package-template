@@ -81,7 +81,6 @@ make all
 ├── docs/
 │   ├── dev-charter/       # 開発憲章（git subtree）
 │   ├── architecture.md    # アーキテクチャ設計
-│   ├── file-map.md        # ファイルレベル依存マップ
 │   ├── specification.md   # 仕様書
 │   └── ui-design.md       # UI設計（このテンプレートは該当なし）
 ├── examples/              # 実装パターンサンプル
@@ -98,7 +97,6 @@ make all
 | ドキュメント | 内容 |
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | アーキテクチャ設計 |
-| [docs/file-map.md](docs/file-map.md) | ファイルレベル依存マップ |
 | [docs/specification.md](docs/specification.md) | 仕様書 |
 | [docs/ui-design.md](docs/ui-design.md) | UI設計 |
 | [README_TEMPLATE.md](README_TEMPLATE.md) | プロジェクト用 README 雛形 |
