@@ -81,7 +81,6 @@ make all
 ├── docs/
 │   ├── dev-charter/       # Development charter (git subtree)
 │   ├── architecture.md    # Architecture design
-│   ├── file-map.md        # File-level dependency map
 │   ├── specification.md   # Specification
 │   └── ui-design.md       # UI design (N/A for this template)
 ├── examples/              # Implementation pattern samples
@@ -98,7 +97,6 @@ make all
 | Document | Description |
 |---|---|
 | [docs/architecture.md](docs/architecture.md) | Architecture design |
-| [docs/file-map.md](docs/file-map.md) | File-level dependency map |
 | [docs/specification.md](docs/specification.md) | Specification |
 | [docs/ui-design.md](docs/ui-design.md) | UI design |
 | [README_TEMPLATE.md](README_TEMPLATE.md) | Project README template |
